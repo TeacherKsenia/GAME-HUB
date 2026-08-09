@@ -1,0 +1,7 @@
+.chrome-*/
+*-check.png
+browser-*-check.mjs
+*.lnk
+Thumbs.db
+.DS_Store
+
